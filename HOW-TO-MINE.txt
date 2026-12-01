@@ -1,0 +1,22 @@
+HOW TO MINE SHERU BIT (real chain, like Bitcoin)
+================================================
+
+1. Download sheru.py, node.py and sheru_chain.json from this site.
+2. Install Python 3 (python.org) if you don't have it. Nothing else needed.
+3. Create your wallet:
+     python3 sheru.py create-wallet
+   Keep your private key SECRET. Never share it with anyone.
+4. Mine (reward goes to YOUR address):
+     python3 sheru.py mine --miner YOUR-ADDRESS
+   Each block takes about 10 minutes and pays 50 SHERU.
+5. Check your balance:
+     python3 sheru.py balance --address YOUR-ADDRESS
+6. Run the public node:
+     python3 node.py --port 5000
+   Then open http://localhost:5000/info in your browser.
+
+Chain facts: 106 blocks, 5250 / 20,000,000 SHERU mined,
+reward 50 SHERU/block, halving every 200,000 blocks,
+target block time 600 seconds.
+
+Mining gives you coins. Money comes only when someone buys your coins.
